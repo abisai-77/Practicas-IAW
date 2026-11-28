@@ -1,0 +1,10 @@
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+	       xmlns:alm="http://utvt.edu.mx/almacen">
+  <soap:Body>
+    <alm:ConsultarExistencia>
+      <alm:producto>Silla</alm:producto>
+    </alm:ConsultarExistencia>
+  </soap:Body>
+</soap:Envelope>
+
+
